@@ -14,7 +14,7 @@
 
 ### 👨🏻‍💻 About me
 
-- 🧭 **16+ years** shipping ERP systems, booking platforms, SaaS products and AI agents for clients across **Germany, the UK, Denmark, Thailand, the USA and India**.
+- 🧭 **17+ years** shipping ERP systems, booking platforms, SaaS products and AI agents for clients across **Germany, the UK, Denmark, Thailand, the USA and India**.
 - 🏢 Currently **Technical Project Manager at Nexuslink Services**, leading a 10–13 person team — while staying **~80% hands-on** in the code.
 - 🤖 Focused on **applied AI**: LLM-powered agents, RAG pipelines, OCR and prompt engineering wired into real business workflows.
 - 🐘 Core in **PHP (Symfony, Laravel)** and **Python**, backed by **AWS, DevOps** and solid database design.
