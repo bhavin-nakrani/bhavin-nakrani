@@ -129,7 +129,8 @@ Listed on the official **[Symfony code contributors](https://symfony.com/contrib
 
 | Period | Role | Company |
 |---|---|---|
-| 2025 – Present | Technical Project Manager | Nexuslink Services Pvt Ltd · Ahmedabad |
+| 2026 – Present | Co-Founder | Lexora Labs · Ahmedabad |
+| 2025 – 2026 | Technical Project Manager | Nexuslink Services Pvt Ltd · Ahmedabad |
 | 2024 – 2025 | Senior Software Engineer | StableLogic Ltd (London) for TEO International (Denmark) · Remote |
 | 2021 – 2024 | Lead Software Engineer | Simform Solutions · Ahmedabad |
 | 2019 – 2021 | Software Developer (Team Lead) | Galitein Technologies · Ahmedabad |
