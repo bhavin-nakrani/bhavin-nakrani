@@ -31,6 +31,7 @@
 
 | Project | What it is | Highlights |
 |---|---|---|
+| **[Lexora Labs](https://lexoratools.com/)** · [Android apps](https://play.google.com/store/apps/dev?id=4710292032984745153) | My own studio: free web tools and Android apps & games | **[Lexora Tools](https://lexoratools.com/)**: 60+ free in-browser tools for finance and tax, PDFs, images and developers, with no sign-up and data that stays on the device · **Android apps & games** on Google Play, e.g. Docilo PDF Scanner, BillMate and Duplicate Photo Finder |
 | **[Linkyfy](https://www.linkyfy.ai/)** | AI-driven LinkedIn outreach SaaS | Empty repo → production in **2 months**, **150+ customers**, built end-to-end solo |
 | **[KiViP-Concierge](https://www.kivip-concierge.com/)** | AI agent service with human-in-the-loop review | Agent workflows for transcription, translation, image, video, document & data tasks |
 | **[AlphaTheta (Pioneer DJ) CRM & Repair Portal](https://repair.pioneerdj.com/customer/claim)** | ERP/CRM + customer repair-claim portal | Built from scratch, used by **2,000+** agents & distributors across Europe, Asia and the USA |
